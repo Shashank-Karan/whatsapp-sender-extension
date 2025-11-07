@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "WA Bulk Sender CSP-safe",
+  "version": "1.0.1",
+  "description": "Bulk WhatsApp messages without eval or clipboard blocks",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" }
+}
